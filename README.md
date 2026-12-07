@@ -1,55 +1,41 @@
-# Region Growing Image Segmentation
+# RegionGrow Pro — Intelligent Image Segmentation Workbench
 
-## Project Overview
+An interactive computer-vision workbench for region-growing image segmentation using Python, OpenCV and Streamlit.
 
-This project implements seed-based Region Growing Image Segmentation using Python and OpenCV.
+## Features
+- Interactive multi-seed selection
+- RGB, LAB and HSV colour spaces
+- Fixed and Floating growth strategies
+- 4-neighbour and 8-neighbour connectivity
+- Adjustable colour tolerance
+- Bilateral denoising and CLAHE enhancement
+- Morphological mask refinement
+- Segmentation overlays and binary masks
+- Boundary extraction and region analytics
+- Colour-space comparison
+- PNG and CSV exports
 
-The algorithm identifies and segments connected image regions based on colour similarity to a user-selected seed point.
+## Screenshots
+### Segmentation Workbench
+![Dashboard](docs/screenshots/regiongrow-dashboard.png)
 
-## Implemented Techniques
+### Region Analytics
+![Analytics](docs/screenshots/regiongrow-analytics.png)
 
-1. Image Upload
-   - Supports uploading multiple images using Google Colab.
+## Technology Stack
+Python, OpenCV, NumPy, Streamlit, Plotly, Pandas, Matplotlib and pytest.
 
-2. Seed Point Selection
-   - Allows users to specify X and Y coordinates within the target object.
+## Installation
+    git clone https://github.com/saloniganvir2004-sketch/Region-Growing-Image-Segmentation.git
+    cd Region-Growing-Image-Segmentation
+    python3 -m venv .venv
+    source .venv/bin/activate
+    python -m pip install -r requirements.txt
+    python -m streamlit run app.py
 
-3. Region Growing
-   - Uses OpenCV flood-fill operations in LAB colour space.
+## Tests
+    python -m pytest -q
 
-4. Tolerance Control
-   - Provides adjustable colour similarity tolerance.
-
-5. Segmentation Visualization
-   - Original image with seed point.
-   - Binary region mask.
-   - Segmented image.
-   - Segmentation overlay.
-
-6. Segmented Area Calculation
-   - Calculates the percentage of image pixels belonging to the segmented region.
-
-## Technologies Used
-
-- Python
-- OpenCV
-- NumPy
-- Matplotlib
-- Google Colab
-
-## Project Structure
-
-Region-Growing-Image-Segmentation/
-├── Region_Growing_Image_Segmentation.ipynb
-├── README.md
-└── requirements.txt
-
-## Execution
-
-1. Open the notebook in Google Colab or Jupyter Notebook.
-2. Upload one or more images.
-3. Enter the seed point coordinates.
-4. Specify the tolerance value.
-5. Execute the notebook cells sequentially.
-6. Observe the segmentation results.
-
+## Author
+**Saloni Ganvir**
+MSc Artificial Intelligence & Data Analytics
